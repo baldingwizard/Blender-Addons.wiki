@@ -1,4 +1,4 @@
-The Dynamic Maths Expression node provides a means to enter a mathematical expression which is then parsed to generate a node group built up of standard maths nodes to implement that expression.
+The Dynamic Maths Expression node provides a means to enter a mathematical expression which is then parsed to generate a node group built up of standard maths nodes to implement that expression. It is available via a Custom Nodes menu within the Node Editor 'Add' menu.
 
 For example, entering the expression 'a+b' will result in a node with two inputs ('a' and 'b'), outputting a single value that is the mathematical sum of 'a' and 'b'.
 
