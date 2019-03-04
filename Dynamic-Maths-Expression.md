@@ -6,6 +6,8 @@ For example, entering the expression 'a+b' will result in a node with two inputs
 
 ![Enter Expression Dialog](https://github.com/baldingwizard/Blender-Addons/blob/master/wiki.images/MathsExpression/enter%20expression.png)
 
+This will result in the automatic creation of the following node group : 
+
 ![Expression 'a+b'](https://github.com/baldingwizard/Blender-Addons/blob/master/wiki.images/MathsExpression/a%2Bb.png)
 
 The following standard mathematical operations are implemented :
@@ -49,4 +51,8 @@ Any of the above functions, operators and comparators can be combined into a sin
 
 The expression can be edited using the Edit button of the custom node created with the node group. The node group is compatible with GPU rendering (since it only uses 'standard' Maths nodes) and can be exported to use in a Blend file independently of the add-on.
 
+The expression can be arbitrarily complicated and the groups inputs and outputs will be automatically updated with the relevant inputs and outputs to the expression.
+
 ![Edit expression](https://github.com/baldingwizard/Blender-Addons/blob/master/wiki.images/MathsExpression/more%20complicated%20expression.png)
+
+Note also that multiple expressions can be entered, separated by commas, so as to provide a group with multiple outputs - for example, “sum=a+b+c,distance=(a*a+b*b+c*c)**0.5,minimum=min(min(a,b),c),maximum=max(max(a,b),c)” to create a group with inputs of a,b,c and outputs of sum,distance,minimum,maximum.
