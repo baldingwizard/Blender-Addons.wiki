@@ -2,7 +2,7 @@ The Dynamic Maths Expression add-on provides a means to enter a mathematical exp
 
 ![Add Expression](https://github.com/baldingwizard/https://github.com/baldingwizard/Blender-Addons/blob/master/wiki.images/MathsExpression/menuoption%20-%20new.png-Addons/blob/master/wiki.images/MathsExpression/a%2Bb.png)
 
-For example, entering the expression 'a+b' will result in a node with two inputs ('a' and 'b'), outputting a single value that is the mathematical sum of 'a' and 'b'.
+For example, entering the expression `a+b` will result in a node with two inputs ('a' and 'b'), outputting a single value that is the mathematical sum of 'a' and 'b'.
 
 ![Enter Expression Dialog](https://github.com/baldingwizard/Blender-Addons/blob/master/wiki.images/MathsExpression/enter%20expression.png)
 
@@ -55,4 +55,4 @@ The expression can be arbitrarily complicated and the groups inputs and outputs 
 
 ![Edit expression](https://github.com/baldingwizard/Blender-Addons/blob/master/wiki.images/MathsExpression/more%20complicated%20expression.png)
 
-Note also that multiple expressions can be entered, separated by commas, so as to provide a group with multiple outputs - for example, “sum=a+b+c,distance=(a*a+b*b+c*c)**0.5,minimum=min(min(a,b),c),maximum=max(max(a,b),c)” to create a group with inputs of a,b,c and outputs of sum,distance,minimum,maximum.
+Note also that multiple expressions can be entered, separated by commas, so as to provide a group with multiple outputs - for example, `sum=a+b+c,distance=(a*a+b*b+c*c)**0.5,minimum=min(min(a,b),c),maximum=max(max(a,b),c)` to create a group with inputs of a,b,c and outputs of sum,distance,minimum,maximum.
