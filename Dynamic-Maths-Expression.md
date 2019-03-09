@@ -6,7 +6,7 @@
 ## Details
 The Dynamic Maths Expression add-on provides a means to enter a mathematical expression which is then parsed to generate a node group built up of standard maths nodes to implement that expression. It is available within the Node Editor 'Add' menu as 'Maths Expression'. On selecting the menu option you'll be presented with a popup window prompting for you to enter your expression.
 
-![Add Expression](https://github.com/baldingwizard/https://github.com/baldingwizard/Blender-Addons/blob/master/wiki.images/MathsExpression/menuoption%20-%20new.png-Addons/blob/master/wiki.images/MathsExpression/a%2Bb.png)
+![Add Expression](https://github.com/baldingwizard/https://github.com/baldingwizard/Blender-Addons/blob/master/wiki.images/MathsExpression/menuoption%20-%20new.png)
 
 For example, entering the expression `a+b` will result in a node with two inputs ('a' and 'b'), outputting a single value that is the mathematical sum of 'a' and 'b'.
 
