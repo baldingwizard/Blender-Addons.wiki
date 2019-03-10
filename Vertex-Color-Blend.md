@@ -15,3 +15,5 @@ The 'Number of steps' controls how many times the 'blend' operation should be ap
 The 'Background' settings determine how much Red, Green, Blue is applied to the rest of the mesh before the operation.
 
 The Vertex Group indicates which vertices should be the source of the colors to blend over the mesh.
+
+![Result](https://github.com/baldingwizard/Blender-Addons/blob/master/wiki.images/VertexColorBlend/before-after.gif)
