@@ -1,5 +1,7 @@
 ## !!! Note !!!
-**This add-on has been used as the basis of a 'production-ready' add-on available on Blender Market at [https://blendermarket.com/products/node-expressions](https://blendermarket.com/products/node-expressions)**
+**This add-on has been used as the basis of a 'production-ready' add-on available on Blender Market at [https://blendermarket.com/products/node-expressions](https://blendermarket.com/products/node-expressions). The 'Lite' version is available here as well as being available on Blender Market at the above link**
+
+The 'full' version includes additional functionality such as sub-expressions, optimisations, text block editing of expressions as well as a 'preset' expression library.
 
 ## Download
 [Maths Expression for Blender 2.7x](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionLiteBlender27.zip)
