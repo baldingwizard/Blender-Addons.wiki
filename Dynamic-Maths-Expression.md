@@ -2,7 +2,7 @@
 **This add-on has been used as the basis of a 'production-ready' add-on available on Blender Market at [https://blendermarket.com/products/node-expressions](https://blendermarket.com/products/node-expressions)**
 
 ## Download
-[Maths Expression for Blender 2.79](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionLiteBlender27.zip)
+[Maths Expression for Blender 2.7x](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionLiteBlender27.zip)
 
 [Maths Expression for Blender 2.8](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionLiteBlender28.zip)
 
