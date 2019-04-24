@@ -1,12 +1,14 @@
-## !!! Note !!!
-**This add-on has been used as the basis of a 'production-ready' add-on available on Blender Market at [https://blendermarket.com/products/node-expressions](https://blendermarket.com/products/node-expressions). The 'Lite' version is available here as well as being available on Blender Market at the above link**
-
-The 'full' version includes additional functionality such as sub-expressions, optimisations, text block editing of expressions as well as a 'preset' expression library.
-
 ## Download
 [Maths Expression (Lite) for Blender 2.7x](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionLiteBlender27.zip)
 
 [Maths Expression (Lite) for Blender 2.8](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionLiteBlender28.zip)
+
+## !!! Note !!!
+**This add-on has been used as the basis of a 'production-ready' add-on available on Blender Market at [https://blendermarket.com/products/node-expressions](https://blendermarket.com/products/node-expressions). The 'Lite' version is available here as well as being available on Blender Market at the above link**
+
+The 'full' version includes additional functionality such as sub-expressions, optimisations, text block editing of expressions as well as a 'preset' expression library and more.
+
+
 
 ## Details
 The Dynamic Maths Expression add-on provides a means to enter a mathematical expression which is then parsed to generate a node group built up of standard maths nodes to implement that expression. It is available within the Node Editor 'Add' menu as 'Maths Expression'. On selecting the menu option you'll be presented with a popup window prompting for you to enter your expression.
