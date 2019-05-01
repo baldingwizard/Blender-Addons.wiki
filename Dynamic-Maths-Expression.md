@@ -3,6 +3,9 @@
 
 [Maths Expression (Lite) for Blender 2.8](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionLiteBlender28.zip)
 
+[Maths Expression (Full) (BlenderMarket)](https://blendermarket.com/products/node-expressions)
+
+
 ## !!! Note !!!
 **This add-on has been used as the basis of a 'production-ready' add-on available on Blender Market at [https://blendermarket.com/products/node-expressions](https://blendermarket.com/products/node-expressions). The 'Lite' version is available here as well as being available on Blender Market at the above link**
 
