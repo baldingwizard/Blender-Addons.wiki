@@ -1,0 +1,21 @@
+## Download
+[Smoke2EXR for Blender 2.79](https://github.com/baldingwizard/Blender-Addons/blob/master/Smoke2EXR27_0.10.zip)
+
+[Smoke2EXR for Blender 2.8](https://github.com/baldingwizard/Blender-Addons/blob/master/Smoke2EXR28_0.10.zip)
+
+## Details
+Provides a new button on the Smoke Domain 'Cache' panel to 'Convert Smoke to EXR'. Clicking this button (with the smoke baked to a named cache) will convert the smoke into an EXR file, as a sequence of 'slices' through the smoke. This can then be used independently from the smoke simulation and can be used to manipulate the smoke in various ways (eg, by applying volumetric displacement).
+
+NOTE: The texture coordinates can be mapped using the following calculations (which can be parsed by the Maths Expression add-on to generate the required node group):
+
+    _x = Input[x]
+    _y = Input[y]
+    _z = Input[z]
+    
+    _sliceNo = floor(min(1,max(_z,0)) * ZSlices{128})
+    
+    _newx = (min(1,max(_x,0)) + _sliceNo)/ZSlices
+    
+    Output[] = combine(_newx, _y, 0)
+
+I'll provide some better examples in due course.
