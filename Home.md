@@ -6,6 +6,8 @@ These add-ons are provided free to use for whatever purpose provided you do no c
 
 [Particles To Path](https://github.com/baldingwizard/Blender-Addons/wiki/Particles-To-Path)
 
+[Smoke2EXR](https://github.com/baldingwizard/Blender-Addons/wiki/Smoke2EXR)
+
 [Vertex Color Blend](https://github.com/baldingwizard/Blender-Addons/wiki/Vertex-Color-Blend)
 
 ## Installation
