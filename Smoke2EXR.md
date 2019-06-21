@@ -6,7 +6,7 @@
 ## Details
 Provides a new button on the Smoke Domain 'Cache' panel to 'Convert Smoke to EXR'. Clicking this button (with the smoke baked to a named cache) will convert the smoke into an EXR file, as a sequence of 'slices' through the smoke. This can then be used independently from the smoke simulation and can be used to manipulate the smoke in various ways (eg, by applying volumetric displacement).
 
-NOTE: The texture coordinates can be mapped using the following calculations (which can be parsed by the Maths Expression add-on to generate the required node group):
+NOTE: The texture coordinates can be mapped using the following calculations (which can be parsed by the [Maths Expression](https://github.com/baldingwizard/Blender-Addons/wiki/Dynamic-Maths-Expression) add-on to generate the required node group):
 
     _x = Input[x]
     _y = Input[y]
