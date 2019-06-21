@@ -1,4 +1,4 @@
-(aka Node Expressions)
+(aka "Node Expressions")
 
 ## Download
 [Maths Expression (Lite) for Blender 2.7x (1.10)](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionLiteBlender27_1.10.zip)
