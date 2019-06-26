@@ -1,11 +1,11 @@
 (aka "Node Expressions")
 
 ## Download
-[Maths Expression (Lite) for Blender 2.7x (1.10)](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionLiteBlender27_1.10.zip)
+[Node Expressions (Lite) for Blender 2.7x (1.10)](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionLiteBlender27_1.10.zip)
 
-[Maths Expression (Lite) for Blender 2.8 (1.10)](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionLiteBlender28_1.10.zip)
+[Node Expressions (Lite) for Blender 2.8 (1.10)](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionLiteBlender28_1.10.zip)
 
-[Maths Expression (Full) (BlenderMarket)](https://blendermarket.com/products/node-expressions) 
+[Node Expressions (Full) (BlenderMarket)](https://blendermarket.com/products/node-expressions) 
 (or see below)
 
 
