@@ -18,4 +18,5 @@ NOTE: The texture coordinates can be mapped using the following calculations (wh
     
     Output[] = combine(_newx, _y, 0)
 
-I'll provide some better examples in due course.
+I'll provide some better examples in due course. Also, see [https://baldingwizard.wixsite.com/blog/smoke2exr](https://baldingwizard.wixsite.com/blog/smoke2exr)
+
