@@ -1,6 +1,6 @@
 (aka "Node Expressions")
 
-See also [BaldingWizard blog for additional information](https://baldingwizard.wixsite.com/blog/add-ons)
+See also [BaldingWizard blog](https://baldingwizard.wixsite.com/blog/add-ons) for examples and additional information.
 
 ## Download
 [Node Expressions (Lite) for Blender 2.7x (1.10)](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionLiteBlender27_1.10.zip)
