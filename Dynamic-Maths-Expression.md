@@ -1,4 +1,5 @@
 (aka "Node Expressions")
+See also [BaldingWizard blog for additional information](https://baldingwizard.wixsite.com/blog/add-ons)
 
 ## Download
 [Node Expressions (Lite) for Blender 2.7x (1.10)](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionLiteBlender27_1.10.zip)
