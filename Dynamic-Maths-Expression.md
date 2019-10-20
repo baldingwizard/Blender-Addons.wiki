@@ -8,7 +8,6 @@ See also [BaldingWizard blog](https://baldingwizard.wixsite.com/blog/add-ons) fo
 [Node Expressions (Lite) for Blender 2.8 (1.11)](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionLiteBlender28_1.11.zip)
 
 [Node Expressions (Full) (BlenderMarket)](https://blendermarket.com/products/node-expressions) 
-(or see below)
 
 [Node Expressions (Full) for Blender 2.7x (1.31)](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionBlender27_1.31.zip)
 
