@@ -10,9 +10,13 @@ See also [BaldingWizard blog](https://baldingwizard.wixsite.com/blog/add-ons) fo
 [Node Expressions (Full) (BlenderMarket)](https://blendermarket.com/products/node-expressions) 
 (or see below)
 
+[Node Expressions (Full) for Blender 2.7x (1.31)](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionBlender27_1.31.zip)
+
+[Node Expressions (Full) for Blender 2.8 (1.31)](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionBlender28_1.31.zip)
+
 
 ## !!! Note !!!
-**This add-on has been used as the basis of a 'production-ready' add-on available on Blender Market at [https://blendermarket.com/products/node-expressions](https://blendermarket.com/products/node-expressions).** The 'Lite' version is available here as well as being available on Blender Market at the above link. Alternatively, **support me by sending £4 to https://www.paypal.me/BaldingWizard and I'll email you the latest 'Full' version with thanks**
+**This add-on has been used as the basis of a 'production-ready' add-on available on Blender Market at [https://blendermarket.com/products/node-expressions](https://blendermarket.com/products/node-expressions). The full version is now also available free to download (see above)** The 'Lite' version is available here as well as being available on Blender Market at the above link. Alternatively, **please support me by sending a donation to https://www.paypal.me/BaldingWizard or wizard@sedman.me.uk**
 
 The 'full' version includes additional functionality such as sub-expressions, optimisations, text block editing of expressions as well as a 'preset' expression library and more.
 
