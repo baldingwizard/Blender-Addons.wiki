@@ -9,9 +9,9 @@ See also [BaldingWizard blog](https://baldingwizard.wixsite.com/blog/add-ons) fo
 
 [Node Expressions (Full) (BlenderMarket)](https://blendermarket.com/products/node-expressions) 
 
-[Node Expressions (Full) for Blender 2.7x (1.31)](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionBlender27_1.31.zip)
+[Node Expressions (Full) for Blender 2.7x (1.32)](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionBlender27_1.32.zip)
 
-[Node Expressions (Full) for Blender 2.8 (1.31)](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionBlender28_1.31.zip)
+[Node Expressions (Full) for Blender 2.8 (1.32)](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionBlender28_1.32.zip)
 
 
 ## !!! Note !!!
