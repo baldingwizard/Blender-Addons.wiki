@@ -3,6 +3,11 @@
 
 [Smoke2EXR for Blender 2.8](https://github.com/baldingwizard/Blender-Addons/blob/master/Smoke2EXR28_0.14.zip)
 
+[Fluid2EXR (Blender 2.82+)](https://github.com/baldingwizard/Blender-Addons/blob/master/Fluid2EXR.zip)
+
+## NOTE
+Fluid2EXR is effectively a re-write to use the cached simulation data directly from the fluid modifier - instead of importing from the pointcache file. This is more efficient and can access the data directly - removing the need for using pointcache and making it compatible with the new Mantaflow fluid simulation at Blender version 2.82 and later. The operator is available via the F3 operator search as 'Fluid2EXR'.
+
 ## Details
 Provides a new button on the Smoke Domain 'Cache' panel to 'Convert Smoke to EXR'. Clicking this button (with the smoke baked to a named cache) will convert the smoke into an EXR file, as a sequence of 'slices' through the smoke. This can then be used independently from the smoke simulation and can be used to manipulate the smoke in various ways (eg, by applying volumetric displacement).
 
