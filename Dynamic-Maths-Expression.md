@@ -14,6 +14,10 @@ See also [BaldingWizard blog](https://baldingwizard.wixsite.com/blog/add-ons) fo
 [Node Expressions (Full) for Blender 2.8 (1.33)](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionBlender28_1.33.zip)
 
 
+Experimental : [Node Expressions (Full) for Blender 2.8 (1.34)](https://github.com/baldingwizard/Blender-Addons/blob/master/MathsExpressionBlender28_1.34_experimental.zip)
+(includes changes for supporting optional iterations and other minor syntax support for additional Mandelbulb presets)
+
+
 ## !!! Note !!!
 **This add-on has been used as the basis of a 'production-ready' add-on available on Blender Market at [https://blendermarket.com/products/node-expressions](https://blendermarket.com/products/node-expressions). The full version is now also available free to download (see above)** The 'Lite' version is available here as well as being available on Blender Market at the above link. Alternatively, **please support me by sending a donation to https://www.paypal.me/BaldingWizard or wizard@sedman.me.uk**
 
